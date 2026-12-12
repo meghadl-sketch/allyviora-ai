@@ -1,2 +1,4 @@
-# allyviora-ai
-Allyviora AI – Personalized Agentic AI Career Companion
+# Allyviora AI — Presentation Edition
+Derived from V5.1 Unified Privacy First. Original landing layout, CSS, logo and supplied video retained. Separate static demonstration dashboard uses fixed fictional examples, not original backend views or real AI. No authentication, network API, storage, email access or payment. The original ZIP is unchanged.
+
+Publish: extract this ZIP; upload the contents (index.html, styles.css, demo.css, logo.png, js/, media/, .nojekyll) to a new GitHub repository or a dedicated publishing branch. In Settings > Pages select Deploy from a branch, the chosen branch, /(root), Save. Do not upload the original full-stack ZIP. Open the Pages URL and choose Sign in or Try demo. Test on desktop and mobile before presenting. Review the supplied video visually and audibly for private information and rights before publishing; captions are not supplied because the original transcript was unverified.
