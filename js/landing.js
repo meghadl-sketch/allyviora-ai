@@ -126,7 +126,7 @@
           </ul>
         </div>
 
-        <div class="lp-story-hero" id="lp-story"><h2>Meet Maya and Ally</h2><p>Our career journey in a short animated story.</p><video controls preload="none" playsinline src="./media/demo.mp4?v=51">Your browser does not support video.</video></div>
+        <div class="lp-story-hero" id="lp-story"><h2>Meet Maya and Ally</h2><p>Our career journey in a short animated story.</p><video controls preload="none" playsinline poster="./media/demo-poster.jpg" src="./media/demo.mp4?v=51#t=1">Your browser does not support video.</video></div>
       </section>
       <section class="lp-wrap lp-sec" aria-label="Career journey">
         <div class="lp-journey" id="lpjourney">
